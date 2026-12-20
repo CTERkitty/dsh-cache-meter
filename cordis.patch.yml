@@ -1,0 +1,6 @@
+# dsh-cache-meter —— bundle patch
+# 把本插件挂进 DSH：host 侧回源本地 Bionic 后端 /slots 算前缀缓存命中率，
+# client 侧挂件定时拉取展示。纯 insert 行，不带运行期配置覆盖。
+- insert:
+    - id: cache-meter
+      name: 'dsh-cache-meter'

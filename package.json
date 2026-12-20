@@ -1,0 +1,37 @@
+{
+  "name": "dsh-cache-meter",
+  "version": "0.3.0",
+  "private": true,
+  "description": "DSH plugin: read the local llama.cpp backend /slots prefix-cache hit ratio and show it as a third pill in the composer statistics row, beside the shipped activity/usage pills. The pill only appears in sessions whose selected model is routed by a loopback (local) endpoint, and only once a llama.cpp backend is detected, so OpenAI/Anthropic/Gemini cache readouts stay untouched.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cache",
+    "prefix-cache",
+    "llama.cpp",
+    "bionic"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "license": "MIT"
+}
