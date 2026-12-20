@@ -152,7 +152,8 @@ dsh-cache-meter/
 - 依赖的 client 服务：`slots`、`configForms`、`remote`、`remote.models`、`modelDirectories`。
   全部写在 `lib/client.js` 的 `exports.inject` 里；DSH 升级若改了服务名，插件会因
   `inject` 未满足而不加载（而不是崩页面）。
-- 后端只认 `llama-server.exe` 进程。其它推理后端（ /  / Ollama）不适用。
+- 后端只认 `llama-server.exe` 进程（llama.cpp / Bionic 等同款）。、Ollama、LM Studio 等
+  即使挂在回环地址上也不会被识别成药丸数据源。
 
 ## 开发
 
